@@ -1,1 +1,0 @@
-The following pages describe each component in Baobab.
